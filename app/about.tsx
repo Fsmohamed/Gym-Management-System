@@ -1,5 +1,6 @@
 // app/(tabs)/settings.tsx
 import { Link } from 'expo-router';
+import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
 export default function SettingsScreen() {
